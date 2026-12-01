@@ -61,5 +61,4 @@ Guamaré tem 4.911 domicílios ocupados. Desses, 1.872 têm ligação à rede de
 ## Outras fontes consultadas
 
 A PNSB (IBGE) e o SINISA (Ministério das Cidades) foram consultados. O grupo manteve o Censo 2022 por trazer a
-informação por domicílio, com a mesma metodologia para os 167 municípios, e por ser mais simples de tratar no prazo do
-projeto.
+informação por domicílio, com a mesma metodologia para os 167 municípios.
