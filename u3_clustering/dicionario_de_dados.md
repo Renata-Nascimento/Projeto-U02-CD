@@ -140,6 +140,10 @@ para testar hipóteses sobre os grupos.
 As respostas das APIs ficam sem alteração em `dados/brutos/`: `sidra_9923_urbanizacao_rn_2022.json`,
 `ibge_localidades_municipios_rn.json` e `ibge_pesquisa39_mortalidade_infantil_rn.json`. Acesso em 13/12/2026.
 
+O contorno dos municípios usado no mapa do notebook 05 fica em `dados/brutos/ibge_malha_municipios_rn.json` (IBGE, API
+de Malhas Territoriais: https://servicodados.ibge.gov.br/api/v3/malhas/estados/24?formato=application/vnd.geo%2Bjson&intrarregiao=municipio&qualidade=intermediaria).
+Acesso em 14/12/2026.
+
 ## Outras fontes consultadas
 
 A PNSB (IBGE) e o SINISA (Ministério das Cidades) foram consultados. O grupo manteve o Censo 2022 por trazer a
